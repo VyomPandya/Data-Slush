@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Tracking Demo</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; }
+        nav { background: #333; padding: 10px; position: fixed; width: 100%; top: 0; }
+        nav a { color: white; text-decoration: none; margin-right: 20px; }
+        section { padding: 100px 20px; min-height: 100vh; }
+        #home { background: #f0f0f0; }
+        #about { background: #e0e0e0; }
+        #blog { background: #d0d0d0; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#home" onclick="trackNavClick('Home')">Home</a>
+        <a href="#about" onclick="trackNavClick('About')">About</a>
+        <a href="#blog" onclick="trackNavClick('Blog')">Blog</a>
+    </nav>
+
+    <section id="home">
+        <h1>Home Section</h1>
+        <p>This is the home section with lots of content to enable scrolling...</p>
+        <div style="height: 800px; background: #ccc; margin: 20px 0;"></div>
+    </section>
+
+    <section id="about">
+        <h1>About Section</h1>
+        <p>This is the about section with more content...</p>
+        <div style="height: 800px; background: #ccc; margin: 20px 0;"></div>
+    </section>
+
+    <section id="blog">
+        <h1>Blog Section</h1>
+        <p>This is the blog section with even more content...</p>
+        <div style="height: 800px; background: #ccc; margin: 20px 0;"></div>
+    </section>
+
+    <!-- Google Tag Manager -->
+    <script>
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-XXXXXXX');
+    </script>
+
+    <script src="tracking.js"></script>
+</body>
+</html> 
